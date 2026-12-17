@@ -1,0 +1,10 @@
+Scikit-learn Example Gallery (scikit-learn.org/stable/auto_examples/)
+Column Transformer with Mixed Types (compose/plot_column_transformer_mixed_types.html)
+Time-related feature engineering (applications/plot_cyclical_feature_engineering.html)
+Post-hoc tuning the cut-off point of decision function (model_selection/plot_tuned_decision_threshold.html)
+Statsmodels Examples (statsmodels.org/stable/examples/index.html)
+Pandas Cookbook e User Guide (pandas.pydata.org/docs/user_guide/cookbook.html e user_guide/index.html)
+Seaborn Example Gallery (seaborn.pydata.org/examples/)
+Matplotlib Gallery e Cheatsheets (matplotlib.org/stable/gallery/ e matplotlib.org/cheatsheets/)
+Machine Learning for Trading — GitHub di Stefan Jansen
+Python Data Science Handbook (Jake VanderPlas)
